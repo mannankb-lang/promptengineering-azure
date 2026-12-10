@@ -19,8 +19,7 @@ This is a **Git-ready Azure starter** based on the AWS/Anthropic helper code sha
 
 Keep `.env` and secrets out of Git. Check your Azure resource's supported API version; update `.env` if necessary.
 
-Source inspiration: https://github.com/03sarath/prompt-engineering
-Respect the upstream project's license and attribution when copying its content.
+
 
 ## Publish as an independent GitHub repository
 
